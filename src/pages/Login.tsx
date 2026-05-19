@@ -2,7 +2,7 @@ import { useState } from 'react';
 import Swal from 'sweetalert2';
 // useNavigate: هوك (Hook) نستخدمه برمجياً لتوجيه المستخدم لصفحة أخرى تلقائياً بعد ما ينجح في تسجيل الدخول.
 import { Link, useNavigate } from 'react-router-dom'; // أضفنا useNavigate
-import { Mail, Lock, ChevronLeft, ShieldCheck, Truck } from 'lucide-react';
+import { Mail, Lock, ChevronLeft, ShieldCheck } from 'lucide-react';
 import { supabase } from '../utils/supabase';
 
 export default function Login() {
