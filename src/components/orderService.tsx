@@ -1,10 +1,10 @@
 import { supabase } from '../utils/supabase';
 import Swal from 'sweetalert2';
 
-export const submitOrder = async (cartItems, total) => {
+export const submitOrder = async (cartItems: any[], total: number) => {
     const { data: { user } } = await supabase.auth.getUser();
     const { error } = await supabase.from('orders').insert([
-        { client_id: user.id, items: cartItems, total_price: total, status: 'pending' }
+        { client_id: user?.id, items: cartItems, total_price: total, status: 'pending' }
     ]);
 
     if (error) {
